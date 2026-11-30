@@ -1,0 +1,422 @@
+{
+  "experiment_id": "continuous-inspection-main-root-means-v1",
+  "control_variables": [
+    "shared qualified 240Hz PyFlyt physics and 120Hz control",
+    "same causal structured sensor model and public tools",
+    "same private root within paired methods",
+    "fixed full report/target/bin denominators",
+    "same 600s wallclock 1x; compute and link delays consume flight time",
+    "same infrastructure retry cap; policy failure stays a completed scored trace",
+    "no cross-root learning, memory, cache or prompt changes after G4"
+  ],
+  "metric": {
+    "name": "Y",
+    "unit": "bounded quality [0,1]",
+    "direction": "higher"
+  },
+  "statistical_unit": "case",
+  "conditions": [
+    "B0",
+    "B1",
+    "B2",
+    "B3-M1",
+    "B3-M2",
+    "B3-M3",
+    "B4-M1",
+    "B4-M2"
+  ],
+  "recording_semantics": {
+    "seed_0": "one root mean, not an extra flight, random seed or inferential replicate",
+    "root_denominator": 72,
+    "actual_episode_denominator": 1296,
+    "condition_repeats": {
+      "B0": 1,
+      "B1": 1,
+      "B2": 1,
+      "B3-M1": 3,
+      "B3-M2": 3,
+      "B3-M3": 3,
+      "B4-M1": 3,
+      "B4-M2": 3
+    },
+    "inner_sdk": "separate complete classic and LLM rectangles, then complete outer root means; operational failures block aggregation",
+    "root_metadata": [
+      {
+        "case_id": "main-ID-L1-00",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-01",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-02",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-03",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-04",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-05",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-06",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-07",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-08",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-09",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-10",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-11",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-12",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-13",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-14",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L1-15",
+        "domain": "ID",
+        "level": 1
+      },
+      {
+        "case_id": "main-ID-L2-00",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-01",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-02",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-03",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-04",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-05",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-06",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-07",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-08",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-09",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-10",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-11",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-12",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-13",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-14",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L2-15",
+        "domain": "ID",
+        "level": 2
+      },
+      {
+        "case_id": "main-ID-L3-00",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-01",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-02",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-03",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-04",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-05",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-06",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-07",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-08",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-09",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-10",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-11",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-12",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-13",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-14",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-ID-L3-15",
+        "domain": "ID",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L2-00",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-01",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-02",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-03",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-04",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-05",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-06",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-07",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-08",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-09",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-10",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L2-11",
+        "domain": "OOD",
+        "level": 2
+      },
+      {
+        "case_id": "main-OOD-L3-00",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-01",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-02",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-03",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-04",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-05",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-06",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-07",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-08",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-09",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-10",
+        "domain": "OOD",
+        "level": 3
+      },
+      {
+        "case_id": "main-OOD-L3-11",
+        "domain": "OOD",
+        "level": 3
+      }
+    ]
+  },
+  "primary_inference": {
+    "protocol": "planning/statistical-protocol.ral.v1.md",
+    "sha256": "b18123390584f3f260d9bcc80b0455402ccc68f606ad428fe06804e04d2e795f",
+    "primary_family": "architecture-M1, architecture-M2, selected-classic-M1, each in ID and OOD: global Holm6",
+    "classic_selection": "All18 six-root B0/B1/B2 development slots must complete. Select B1 or B2 by equal-level macro Y; tie within1e-12 goes B1. Freeze signed result before main. Both classic-option contrasts above are descriptive SDK records; exactly one selected option enters primary six; the other never increases or replaces that family.",
+    "bootstrap": "nominal pointwise diagnostic only; conservative finite bounded test is primary; no assumed power to detect .05"
+  },
+  "clock": {
+    "physics_hz": 240,
+    "control_hz": 120,
+    "episode_seconds": 600,
+    "wall_time_scale": 1,
+    "lag_limit_ms": 100,
+    "ordinary_total_attempts": 2
+  },
+  "scope": "Closed main matrix. Clean, ablation, injected-delay and holdout arms were omitted after the scope revision."
+}

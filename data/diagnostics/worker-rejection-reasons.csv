@@ -1,0 +1,91 @@
+condition,tool,reason,rejected
+B3-M1,assign_survey,aircraft externally retired,18
+B3-M1,assign_survey,aircraft has an active job,7
+B3-M1,assign_survey,duration exceeds remaining mission deadline,2865
+B3-M1,assign_survey,link unavailable,20
+B3-M1,assign_survey,stale task card or unknown rule,94
+B3-M1,assign_survey,stale version,5
+B3-M1,cancel_job,job already terminal,8
+B3-M1,enter_safe_exit,stale version,4
+B3-M1,inspect_candidate,aircraft externally retired,4
+B3-M1,inspect_candidate,aircraft has an active job,208
+B3-M1,inspect_candidate,link unavailable,3
+B3-M1,inspect_candidate,stale task card or unknown rule,2
+B3-M1,inspect_candidate,stale version,35
+B3-M1,observe_track,aircraft has an active job,1
+B3-M1,observe_track,observation upload needs an existing report,1
+B3-M2,assign_survey,aircraft externally retired,14
+B3-M2,assign_survey,duration exceeds remaining mission deadline,2
+B3-M2,assign_survey,link unavailable,11
+B3-M2,assign_survey,stale task card or unknown rule,2014
+B3-M2,assign_survey,unknown aircraft,3490
+B3-M2,assign_survey,unknown public region,7
+B3-M2,enter_safe_exit,link unavailable,9
+B3-M2,enter_safe_exit,stale version,1788
+B3-M2,enter_safe_exit,unknown aircraft,617
+B3-M2,inspect_candidate,unknown aircraft,2
+B3-M2,submit_or_revise_report,evidence IDs must be a unique string list,3
+B3-M3,assign_survey,duration exceeds remaining mission deadline,6
+B3-M3,assign_survey,link unavailable,1
+B3-M3,assign_survey,stale task card or unknown rule,8
+B3-M3,assign_survey,stale version,69
+B3-M3,cancel_job,job already terminal,29
+B3-M3,cancel_job,stale version,9
+B3-M3,enter_safe_exit,link unavailable,7
+B3-M3,enter_safe_exit,stale version,192
+B3-M3,handoff_observation,duration exceeds remaining mission deadline,1
+B3-M3,handoff_observation,source observation or version is invalid,2
+B3-M3,inspect_candidate,aircraft externally retired,1
+B3-M3,inspect_candidate,aircraft has an active job,1395
+B3-M3,inspect_candidate,link unavailable,11
+B3-M3,inspect_candidate,stale task card or unknown rule,43
+B3-M3,inspect_candidate,stale version,96
+B3-M3,inspect_candidate,unknown observed candidate,2
+B3-M3,observe_track,aircraft externally retired,24
+B3-M3,observe_track,aircraft has an active job,319
+B3-M3,observe_track,duration exceeds remaining mission deadline,527
+B3-M3,observe_track,link unavailable,15
+B3-M3,observe_track,observation upload needs an existing report,1055
+B3-M3,observe_track,stale task card or unknown rule,80
+B3-M3,observe_track,stale version,101
+B3-M3,observe_track,unknown observed candidate,1
+B3-M3,submit_or_revise_report,a report cannot change object type,132
+B3-M3,submit_or_revise_report,report capacity exhausted,173
+B4-M1,assign_survey,aircraft externally retired,16
+B4-M1,assign_survey,aircraft has an active job,28
+B4-M1,assign_survey,duration exceeds remaining mission deadline,1586
+B4-M1,assign_survey,link unavailable,16
+B4-M1,assign_survey,stale task card or unknown rule,60
+B4-M1,assign_survey,stale version,12
+B4-M1,cancel_job,job already terminal,71
+B4-M1,cancel_job,link unavailable,3
+B4-M1,enter_safe_exit,stale version,30
+B4-M1,inspect_candidate,aircraft externally retired,3
+B4-M1,inspect_candidate,aircraft has an active job,404
+B4-M1,inspect_candidate,link unavailable,3
+B4-M1,inspect_candidate,stale task card or unknown rule,6
+B4-M1,inspect_candidate,stale version,34
+B4-M1,observe_track,aircraft has an active job,9
+B4-M1,observe_track,duration exceeds remaining mission deadline,8
+B4-M1,observe_track,observation upload needs an existing report,1
+B4-M1,submit_or_revise_report,a report cannot change object type,1
+B4-M2,assign_survey,aircraft externally retired,71
+B4-M2,assign_survey,duration exceeds remaining mission deadline,70
+B4-M2,assign_survey,link unavailable,7
+B4-M2,assign_survey,stale task card or unknown rule,2148
+B4-M2,assign_survey,stale version,16
+B4-M2,assign_survey,unknown aircraft,1796
+B4-M2,cancel_job,unknown job,42
+B4-M2,enter_safe_exit,link unavailable,1
+B4-M2,enter_safe_exit,stale version,192
+B4-M2,enter_safe_exit,unknown aircraft,267
+B4-M2,handoff_observation,distinct connected source and destination required,43
+B4-M2,inspect_candidate,aircraft externally retired,7
+B4-M2,inspect_candidate,link unavailable,1
+B4-M2,inspect_candidate,stale task card or unknown rule,219
+B4-M2,inspect_candidate,unknown aircraft,369
+B4-M2,inspect_candidate,unknown observed candidate,2
+B4-M2,observe_track,stale task card or unknown rule,9
+B4-M2,observe_track,unknown aircraft,103
+B4-M2,submit_or_revise_report,candidate handle must be a string,3
+B4-M2,submit_or_revise_report,planar estimate required,3

@@ -1,0 +1,32 @@
+{
+  "public_fields": [
+    "aircraft",
+    "coverage",
+    "events",
+    "jobs",
+    "observations",
+    "report_slots_used",
+    "sim_time",
+    "task_card"
+  ],
+  "max_user_payload_utf8_bytes": 14000,
+  "max_public_frame_utf8_bytes": 10000,
+  "max_tool_history_utf8_bytes": 1500,
+  "max_memory_utf8_bytes": 2000,
+  "observations": {
+    "buffer": 256,
+    "projection": 32
+  },
+  "jobs": {
+    "terminal_projection": 8,
+    "active": "all"
+  },
+  "tool_results": {
+    "buffer": 12,
+    "projection": 8
+  },
+  "periodic_trigger_s": 20,
+  "B4_event_minimum_s": 10,
+  "stop_new_requests_at_s": 590,
+  "outstanding_requests": 1
+}

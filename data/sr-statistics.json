@@ -1,0 +1,112 @@
+{
+  "role": "secondary_descriptive_SR_not_new_confirmatory_tests",
+  "domains": {
+    "ID": {
+      "independent_roots": 48,
+      "level_macro_root_mean_SR": {
+        "B0": 0.5833333333333334,
+        "B1": 0.3125,
+        "B2": 0.2916666666666667,
+        "B3-M1": 0.0,
+        "B3-M2": 0.0,
+        "B3-M3": 0.0,
+        "B4-M1": 0.0,
+        "B4-M2": 0.0
+      },
+      "ci95_root_cluster_percentile_nominal": {
+        "B0": [
+          0.4791666666666667,
+          0.6874999999999999
+        ],
+        "B1": [
+          0.25,
+          0.375
+        ],
+        "B2": [
+          0.22916666666666666,
+          0.3333333333333333
+        ],
+        "B3-M1": [
+          0.0,
+          0.0
+        ],
+        "B3-M2": [
+          0.0,
+          0.0
+        ],
+        "B3-M3": [
+          0.0,
+          0.0
+        ],
+        "B4-M1": [
+          0.0,
+          0.0
+        ],
+        "B4-M2": [
+          0.0,
+          0.0
+        ]
+      },
+      "stratum_counts": {
+        "1": 16,
+        "2": 16,
+        "3": 16
+      }
+    },
+    "OOD": {
+      "independent_roots": 24,
+      "level_macro_root_mean_SR": {
+        "B0": 0.29166666666666663,
+        "B1": 0.041666666666666664,
+        "B2": 0.0,
+        "B3-M1": 0.0,
+        "B3-M2": 0.0,
+        "B3-M3": 0.0,
+        "B4-M1": 0.0,
+        "B4-M2": 0.0
+      },
+      "ci95_root_cluster_percentile_nominal": {
+        "B0": [
+          0.125,
+          0.45833333333333337
+        ],
+        "B1": [
+          0.0,
+          0.125
+        ],
+        "B2": [
+          0.0,
+          0.0
+        ],
+        "B3-M1": [
+          0.0,
+          0.0
+        ],
+        "B3-M2": [
+          0.0,
+          0.0
+        ],
+        "B3-M3": [
+          0.0,
+          0.0
+        ],
+        "B4-M1": [
+          0.0,
+          0.0
+        ],
+        "B4-M2": [
+          0.0,
+          0.0
+        ]
+      },
+      "stratum_counts": {
+        "2": 12,
+        "3": 12
+      }
+    }
+  },
+  "draws": 99999,
+  "sampling_unit": "independent root; repetitions first averaged within root",
+  "interval_scope": "nominal percentile bootstrap, not finite-sample guaranteed coverage; no flattened-repeat Wilson",
+  "receipt_validation": "required upstream; unique metadata alone does not prove root independence"
+}

@@ -1,0 +1,7 @@
+numpy==1.26.4
+PyFlyt==0.29.0
+pybullet==3.2.7
+PyYAML==6.0.3
+numba==0.68.1
+gymnasium==1.4.0
+scipy==1.17.1

@@ -1,0 +1,12 @@
+{
+  "main_lock_sha256": "33de440396646ca1893b0216eac3406a395bfcd03685368157965d83e45c3d5a",
+  "main_subject_sha256": "63e1bc86384693ae75b4828ad0154bffbbff5aa708ee0648963ac8380a5f5fee",
+  "recording_index_sha256": "98f769d6a94520bdfe2e9c1048b13ac0e0b254926b1ea4f434a3cc2f0fc85c20",
+  "v3_trace_sha256": "294114d006bfa8be2947d0afe766c4e7c48ab93bfd6784478a360ee4028e81f6",
+  "retained_llm_flights": 1080,
+  "requests": 22507,
+  "enqueued_commands": 32346,
+  "direct_report_definition": "submit_or_revise_report in the top-level worker tool journal",
+  "additional_report_entries": "multiset subtraction of direct worker records from the report ledger",
+  "scope": "Post hoc projection. World and actor files were read only and matched to receipt-closure hashes."
+}

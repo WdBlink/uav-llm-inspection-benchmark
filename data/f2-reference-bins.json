@@ -1,0 +1,20 @@
+{
+  "scope": "G3 reference qualification, separate from the 1,296 main slots",
+  "world_sha256": "8d60ea4bff2b4624835b4d9bd260ff72d644e76c85a873c6ad4b387f554ad3c6",
+  "targets": 3,
+  "required_bins": 180,
+  "bin_outcomes": {
+    "no_legal_timely_measurement": 103,
+    "positive_quality": 74,
+    "insufficient_quality": 2,
+    "incorrect_class": 1
+  },
+  "score": {
+    "C": 0.9372128637059725,
+    "S": 1.0,
+    "D": 0.4,
+    "H": 1,
+    "E": 1,
+    "Y": 0.7790709545686575
+  }
+}

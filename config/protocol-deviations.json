@@ -1,0 +1,81 @@
+{
+  "deviations": [
+    {
+      "order_index": 275,
+      "kind": "clock_lag_adjudication",
+      "retained_terminal_sha256": "18252375206fc21cfbe91451cce94c3dbfe49c66c9f4ac977aa83867809ebf33",
+      "retained_world_sha256": "551e67acff821b8d38508472942665b5392b0447218cf1301c995ea5e8de7dca",
+      "retained_attempts": 2,
+      "approval_record_sha256": "b80946a96b4de59165c0fd0a76090897b035ba3659d363448982237fcd8acc80"
+    },
+    {
+      "order_index": 277,
+      "kind": "clock_lag_adjudication",
+      "retained_terminal_sha256": "95b6ea5e7fe991322561cf56bb1466d45600a18fc5f954c8eab221e7fb354f68",
+      "retained_world_sha256": "487581e7c7d117b18945e9a9aa06fdc48ebf8ebaa03c2f064a204dde00a3d37d",
+      "retained_attempts": 2,
+      "approval_record_sha256": "339580fa8aa1d10577127be705dc1b29cb4f9d8b3f4ce3d4fb8076b636baad29"
+    },
+    {
+      "order_index": 527,
+      "kind": "attempt_limit_extension",
+      "retained_terminal_sha256": "826492ec173f1fc4bf04ba22248fc8484e722ca50922feab750a57331fb8cd3d",
+      "retained_world_sha256": "1cf6aa39609067b4cb9ba15fab85200b80547bade20da4e8365f9bebdebd3a3b",
+      "retained_attempts": 3,
+      "approval_record_sha256": "41948ad9cff6bfc68c977a75b86aba9028d8b38b64220e6da3cd9e996f234e20"
+    },
+    {
+      "order_index": 531,
+      "kind": "attempt_limit_extension",
+      "retained_terminal_sha256": "cec407b5628e4dd648edd06c56cdc192404b2ecd8e94727aa7183d044ef7f7d4",
+      "retained_world_sha256": "ac61205ea7d1892a50c7c07eb0843f591579ab69b3c6384bf5a5851499c35519",
+      "retained_attempts": 3,
+      "approval_record_sha256": "00b5f4ff1ee52029ccd9f2ca84e5edd6837b4be183d1422cce66258d76b496db"
+    },
+    {
+      "order_index": 532,
+      "kind": "attempt_limit_extension",
+      "retained_terminal_sha256": "c19b8df48a510081a9d933d2ce93730138c5dd32d67b070baaece39ca5e490e7",
+      "retained_world_sha256": "65be66c9045d19f2b29592ad964dab5993e407bad94224c7e41c7356e1dec467",
+      "retained_attempts": 4,
+      "approval_record_sha256": "cc1d9442d036e75d3cdba9b2118111f7a52fd9aeab2410cbc2e3de9963c0a1da"
+    },
+    {
+      "order_index": 714,
+      "kind": "attempt_limit_extension",
+      "retained_terminal_sha256": "ef5285464bc858fb14074d02ec992b61212ea31ae18747ea28a036d947f8f15a",
+      "retained_world_sha256": "e3e76229c7124e7510dbd3118df5583df0ee3647838e60d654595e82323c1017",
+      "retained_attempts": 3,
+      "approval_record_sha256": "a23acc1b9ee2ba6252148a6fcfe0afe94c549a04ad2e06073f497f9ab19097e6"
+    },
+    {
+      "order_index": 946,
+      "kind": "attempt_limit_extension",
+      "retained_terminal_sha256": "fb552869710c37177094aac02d9003493a609eee52a6defeded545ece7f937e2",
+      "retained_world_sha256": "25519de6c28bd3ccfb4b569d8b0505c0e63dfe80cf80184b93b6b011bafcdcbc",
+      "retained_attempts": 3,
+      "approval_record_sha256": "aae0c59845e7e6dbe51784ee0259f440cb57913556938e69f9c7a5ca72a6c59e"
+    },
+    {
+      "order_index": 948,
+      "kind": "attempt_limit_extension",
+      "retained_terminal_sha256": "22d964a6410c07b37940d4fca2e0448c380f3f3c9fa596ad94d5dd786e2ad368",
+      "retained_world_sha256": "2084711325b2329bff0b61b8e8866051a5cccc395880d2f1e545e05996b87ac6",
+      "retained_attempts": 3,
+      "approval_record_sha256": "295fb00ad87f1fb9f1d07e22c9a22c8806bc84bca316fe14b77b599c0c6f66e3"
+    },
+    {
+      "order_index": 1064,
+      "kind": "retry_eligibility_extension",
+      "retained_terminal_sha256": "3468082eb8ff1e70ec1edd10049c3703def7232dc25694101857d1f127ce3549",
+      "retained_world_sha256": "6b96764844dcd72a92117527bcd504b5a6ad43223f6ac096c626b63db9ce5253",
+      "retained_attempts": 2,
+      "approval_record_sha256": "22fd36c22a0c0e9f2dbff48e5772461f04967a908f64c9285be663ea60804e19"
+    }
+  ],
+  "clock_waivers_ms": {
+    "275": 105.7,
+    "277": 139.6
+  },
+  "scope": "Per-slot approvals. Failed and superseded attempts retain resources and have no mission score."
+}

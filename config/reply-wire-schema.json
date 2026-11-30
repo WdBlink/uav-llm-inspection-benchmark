@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "commands"
+  ],
+  "additionalProperties": false,
+  "description": "Frozen structural reply decoder. Worker validation handles argument types and semantics.",
+  "properties": {
+    "note": {
+      "type": "string",
+      "maxLength": 512
+    },
+    "plan": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "string",
+        "maxLength": 256
+      }
+    },
+    "commands": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "assign_survey"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "drone_id",
+                  "region_id",
+                  "duration",
+                  "expected_version",
+                  "rule_id",
+                  "task_card_version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "drone_id": {},
+                  "region_id": {},
+                  "duration": {},
+                  "expected_version": {},
+                  "rule_id": {},
+                  "task_card_version": {}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "inspect_candidate"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "drone_id",
+                  "candidate_id",
+                  "expected_version",
+                  "rule_id",
+                  "task_card_version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "drone_id": {},
+                  "candidate_id": {},
+                  "expected_version": {},
+                  "rule_id": {},
+                  "task_card_version": {}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "observe_track"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "drone_id",
+                  "candidate_id",
+                  "duration",
+                  "report_id",
+                  "expected_version",
+                  "rule_id",
+                  "task_card_version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "drone_id": {},
+                  "candidate_id": {},
+                  "duration": {},
+                  "report_id": {},
+                  "expected_version": {},
+                  "rule_id": {},
+                  "task_card_version": {}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "handoff_observation"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "from_drone",
+                  "to_drone",
+                  "candidate_id",
+                  "duration",
+                  "report_id",
+                  "expected_from_version",
+                  "expected_to_version",
+                  "rule_id",
+                  "task_card_version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "from_drone": {},
+                  "to_drone": {},
+                  "candidate_id": {},
+                  "duration": {},
+                  "report_id": {},
+                  "expected_from_version": {},
+                  "expected_to_version": {},
+                  "rule_id": {},
+                  "task_card_version": {}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "cancel_job"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "job_id",
+                  "expected_version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "job_id": {},
+                  "expected_version": {}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "submit_or_revise_report"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "report_id",
+                  "object_type",
+                  "candidate_id",
+                  "measured_at",
+                  "estimate_xy",
+                  "claimed_class",
+                  "evidence_ids"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "report_id": {},
+                  "object_type": {},
+                  "candidate_id": {},
+                  "measured_at": {},
+                  "estimate_xy": {},
+                  "claimed_class": {},
+                  "evidence_ids": {}
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "enter_safe_exit"
+              },
+              "args": {
+                "type": "object",
+                "required": [
+                  "drone_id",
+                  "expected_version"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "drone_id": {},
+                  "expected_version": {}
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

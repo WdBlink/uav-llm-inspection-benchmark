@@ -1,0 +1,6 @@
+condition,episodes,requests,soft_deadline,flight_closed,service_budget_or_context,closed_before_enqueue,format_failure,empty,commands,backend_over_60s,input_tokens,output_tokens,actor_enqueued,worker_handled,worker_accepted,worker_rejected,unconsumed,policy_jobs_created,policy_jobs_started,policy_jobs_succeeded,direct_report_calls,direct_report_acks,episodes_with_ledger_ack,episodes_with_positive_delivery
+B3-M1,216,3685,201,130,0,0,401,1434,1519,107,23433786,1123762,5091,5091,1816,3275,0,1685,1320,1034,127,127,69,30
+B3-M2,216,6406,0,23,0,0,280,0,6103,0,34265970,1385869,8020,8020,63,7957,0,0,0,0,66,63,53,0
+B3-M3,216,3264,414,158,0,0,65,0,2627,258,22025867,1528785,9107,9107,4808,4299,0,2754,2715,2135,2305,2000,194,42
+B4-M1,216,3305,328,136,0,0,229,1085,1527,199,22406409,1217233,4708,4708,2417,2291,0,2012,1683,1368,326,325,120,51
+B4-M2,216,5847,7,68,326,0,2958,385,2103,5,31516803,3806045,5420,5420,51,5369,0,0,0,0,57,51,14,0
