@@ -1,0 +1,23 @@
+intervention,GLM-4.7-Flash,Qwen3.8-27B,Qwen4-35B-A3B,MiniMax-M4,Qwen3.5-2B-Base (B5),Qwen3.5-2B-Edge (B5),Qwen3.5-2B-Edge (B5-Edge)
+aircraft_id_normalized,0,0,0,0,238,0,0
+dropped_active_job_conflict,0,104,467,129,421,151,311
+dropped_invalid_aircraft,205,0,0,0,0,0,0
+dropped_invalid_handoff_source,0,0,0,1,0,0,0
+dropped_invalid_region,22,0,0,0,0,0,0
+dropped_retired_or_offline,0,6,9,2,2,0,1
+dropped_terminal_cancel,0,9,1,60,0,46,52
+dropped_unknown_candidate,3,59,43,8,107,3,6
+duration_blocked_insufficient,0,1,0,0,0,0,0
+duration_clamped,2,0,0,0,0,2,7
+json_repaired,2,0,8,0,12,3,7
+observe_blocked_unconfirmed,0,0,2,0,0,0,0
+observe_report_bound,0,0,2,0,0,0,0
+preempt_cancel_prepended,0,39,174,47,0,18,37
+report_blocked_normal_class,0,0,5,0,13,1,0
+report_blocked_unconfirmed,0,20,78,13,51,1,0
+report_evidence_aligned,1,31,111,120,35,69,76
+report_hijack_prevented,0,0,7,0,2,0,0
+report_slot_reused,0,5,24,17,2,1,0
+rule_repaired,5,0,0,0,0,0,0
+task_card_synced,8,15,16,6,273,1,1
+version_synced,10,185,335,112,276,56,71
