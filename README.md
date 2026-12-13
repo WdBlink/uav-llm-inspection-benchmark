@@ -47,6 +47,16 @@ When large language model (LLM) agents direct fixed-wing UAVs, the aircraft cann
   <img src="assets/fig2_benchmark_task.png" alt="Real PyFlyt 6-DoF rollouts, 600 s difficulty ladder, and G3 validation reference episode" width="96%">
 </p>
 
+### Method Architecture: `B5` Guardrail & `Qwen3.5-2B-Edge` + `B5-Edge`
+
+<p align="center">
+  <img src="assets/fig_b5_architecture.png" alt="Architecture of the B5 public-boundary runtime guardrail (G1, G2, G3) over continuous 1x wall-clock flight" width="96%">
+</p>
+
+<p align="center">
+  <img src="assets/fig_edge_sft_pipeline.png" alt="Leak-free ID-only edge post-training pipeline (Qwen3.5-2B-Edge) and dual-tier event-gated scheduler (B5-Edge)" width="96%">
+</p>
+
 ---
 
 ## Main Results Summary
